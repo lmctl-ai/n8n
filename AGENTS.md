@@ -2,6 +2,13 @@
 
 Independent n8n-style workflow runtime written from scratch in LMScript, LMCode and a small Go host (`cmd/lmflow-host`). It is not an n8n fork and contains no n8n code. The upstream n8n source lives in testfoss/n8n.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/n8n
+depends_on: lmctl-ai/lmcode-go, lmctl-ai/lmctl, lmctl-ai/lmmock, url:api.telegram.org
+```
+
 ## Start here
 
 Read `durable-memory/index.md` first, then the chapter that matches your task. Do not change behaviour without reading `durable-memory/architecture.md`.
