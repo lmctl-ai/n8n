@@ -6,7 +6,7 @@ Independent n8n-style workflow runtime written from scratch in LMScript, LMCode 
 
 ```repo-map
 repo: lmctl-ai/n8n
-depends_on: lmctl-ai/lmcode-go, lmctl-ai/lmctl, lmctl-ai/lmmock, url:api.telegram.org
+depends_on: lmctl-ai/lmcode-go, lmctl-ai/lmctl, lmctl-ai/lmmock
 ```
 
 ## Start here
